@@ -1,0 +1,18 @@
+video_file: ../data/demo_video_RSL.mp4
+
+model_root: ../data/model_V18_SLT2
+model_config: config.yaml
+model_weights: checkpoint.pth
+
+sequence_max_length: 500
+detector_max_resolution: 1920
+max_resize_workers: 8
+device: cuda
+torch_dtype: fp16
+max_new_tokens: 150
+num_beams: 4
+regen: false
+regen_diversity_penalty: 0.8       # Diversity penalty при `regen=true`
+loop_regen_enabled: true           # Перегенерация при consecutive phrase loop
+loop_min_repeats: 3                # Мин. число подряд идущих повторов фразы
+loop_regen_no_repeat_ngram_size: 4 # `no_repeat_ngram_size` только на loop-regen

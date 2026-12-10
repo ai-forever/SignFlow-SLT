@@ -1,0 +1,17 @@
+*.pth
+*.jpg
+*.jpeg
+*cache*
+*.bin
+*log*.txt
+*.mp4
+_debug/*
+*.tsv
+*.csv
+.ipynb_checkpoints/*
+venv
+*test
+.DS_Store
+.vscode
+data/*
+!data/demo.gif
